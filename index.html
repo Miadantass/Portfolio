@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maria Eduarda Dantas  (Duda) | Back-End, Cibersegurança e Infraestrutura</title>
+<meta name="description" content="Portfólio de Maria Eduarda Dantas Machado, Brasília-DF. Estudante de ADS em busca de estágio ou posição júnior em Back-End, Cibersegurança, Redes e Infraestrutura.">
+<meta name="theme-color" content="#070709">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+
+<header class="nav" id="top">
+  <nav class="nav__inner" aria-label="Navegação principal">
+    <a class="nav__brand" href="#top" aria-label="Maria, início"><span class="bow" aria-hidden="true"></span>Mia</a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    <ul class="nav__list" id="navList">
+      <li><a class="nav__link" href="#sobre">Sobre</a></li>
+      <li><a class="nav__link" href="#jornada">Jornada</a></li>
+      <li><a class="nav__link" href="#projetos">Projetos</a></li>
+      <li><a class="nav__link" href="#skills">Skills</a></li>
+      <li><a class="nav__link" href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero__inner">
+      <div class="hero__text reveal">
+        <p class="hero__tag">Brasília, DF · disponível para estágio</p>
+        <h1 class="hero__title" id="heroTitle">Maria Eduarda<br>Dantas</h1>
+        <p class="hero__lead">Estudante de ADS focada em <strong>Back-End</strong>, cibersegurança, redes e infraestrutura. Também prototipo interfaces no Figma.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#projetos">Ver projetos</a>
+          <a class="btn" href="#contato">Entrar em contato</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <button class="mia" id="mia" type="button" aria-label="Ilustração de mia. Clique para ela reagir">
+<svg viewBox="0 0 320 380" role="img" aria-label="Ilustração de Maria Eduarda: cabelo preto liso e longo, camisa branca e colar com pingente M" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#FF85B3" stop-opacity=".28"/><stop offset="1" stop-color="#FF85B3" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3CDB6"/><stop offset="1" stop-color="#E6B79B"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A6"/><stop offset="1" stop-color="#C9A24D"/></linearGradient>
+  </defs>
+  <circle cx="160" cy="170" r="150" fill="url(#glow)"/>
+  <g class="mia__body">
+    <path d="M40 380 C40 300 90 270 160 270 C230 270 280 300 280 380Z" fill="#fff"/>
+    <path d="M128 272 L160 330 L192 272 L176 266 L160 292 L144 266Z" fill="#E7E5EC"/>
+    <rect x="144" y="228" width="32" height="50" rx="14" fill="#E6B79B"/>
+    <path d="M70 380 C60 300 70 190 100 120 L110 330 Z M250 380 C260 300 250 190 220 120 L210 330Z" fill="#0A0A0C"/>
+    <path class="mia__chain" d="M138 284 Q160 322 182 284" fill="none" stroke="url(#gold)" stroke-width="2.2" stroke-linecap="round"/>
+    <g transform="translate(160 316)"><circle r="11" fill="#14141A" stroke="url(#gold)" stroke-width="1.6"/><path d="M-5 5V-5L0 1L5 -5V5" fill="none" stroke="url(#gold)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+  </g>
+  <g class="mia__head">
+    <path d="M92 150 C84 70 130 36 160 36 C190 36 236 70 228 150 L232 300 L204 300 L204 160 L116 160 L116 300 L88 300Z" fill="#0A0A0C"/>
+    <ellipse cx="160" cy="152" rx="60" ry="76" fill="url(#skin)"/>
+    <path d="M98 148 C96 80 132 58 160 58 C190 58 224 80 222 148 C214 108 196 92 176 86 C150 100 116 104 98 148Z" fill="#0A0A0C"/>
+    <path d="M118 128 Q134 118 148 126" fill="none" stroke="#1A1416" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M172 126 Q186 118 202 128" fill="none" stroke="#1A1416" stroke-width="3.4" stroke-linecap="round"/>
+    <g class="mia__eyes">
+      <g class="mia__eye" data-eye="l"><ellipse cx="132" cy="148" rx="13" ry="8" fill="#fff"/><circle class="mia__pupil" cx="132" cy="148" r="6" fill="#2A1A16"/><circle cx="134" cy="146" r="1.8" fill="#fff"/></g>
+      <g class="mia__eye" data-eye="r"><ellipse cx="188" cy="148" rx="13" ry="8" fill="#fff"/><circle class="mia__pupil" cx="188" cy="148" r="6" fill="#2A1A16"/><circle cx="190" cy="146" r="1.8" fill="#fff"/></g>
+      <path d="M116 146 Q132 136 148 146 M172 146 Q188 136 204 146" fill="none" stroke="#0A0A0C" stroke-width="3" stroke-linecap="round"/>
+      <path d="M115 148 L108 143 M205 148 L212 143" stroke="#0A0A0C" stroke-width="3" stroke-linecap="round"/>
+      <g class="mia__lids"><path d="M119 148 Q132 140 145 148Z" fill="#E9BFA5"/><path d="M175 148 Q188 140 201 148Z" fill="#E9BFA5"/></g>
+    </g>
+    <path d="M160 156 Q155 172 162 176" fill="none" stroke="#C99A82" stroke-width="2" stroke-linecap="round"/>
+    <path class="mia__mouth" d="M146 196 Q160 206 174 196" fill="none" stroke="#B5546F" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="116" cy="180" r="9" fill="#FF85B3" opacity=".18"/><circle cx="204" cy="180" r="9" fill="#FF85B3" opacity=".18"/>
+  </g>
+</svg>
+        </button>
+        <p class="hero__hint" id="miaMsg" role="status" aria-live="polite">Clique em mim.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="sobre" aria-labelledby="sobreT">
+    <h2 class="section__title" id="sobreT"><span class="bow" aria-hidden="true"></span>Sobre mim</h2>
+    <div class="prose">
+      <p>Oie! Sou Maria Eduarda, uma entusiasta da tecnologia, apaixonada por programação, sistemas e pelo universo da computação.</p>
+      <p>Tenho um interesse especial pelo desenvolvimento Back-End, pela lógica por trás das aplicações e por tudo aquilo que acontece nos bastidores da tecnologia. Gosto de entender como os sistemas funcionam, explorar soluções, resolver problemas e transformar ideias em estruturas funcionais e eficientes.</p>
+      <p>Também tenho grande interesse pelo universo da cibersegurança, redes e infraestrutura, áreas que despertam minha curiosidade e me motivam a aprofundar constantemente meus conhecimentos.</p>
+      <p>Acredito que a tecnologia vai muito além do que podemos ver na tela: ela está na arquitetura, na lógica, na segurança e em cada linha de código que faz tudo funcionar.</p>
+      <p>Estou em constante aprendizado, buscando novos desafios e oportunidades para evoluir como desenvolvedora e construir soluções cada vez melhores.</p>
+    </div>
+  </section>
+
+  <section class="section reveal" id="terminal" aria-labelledby="termT">
+    <h2 class="section__title" id="termT"><span class="bow" aria-hidden="true"></span>Terminal</h2>
+    <div class="term" id="term">
+      <div class="term__bar"><i></i><i></i><i></i><span>mia@bsb:~</span></div>
+      <div class="term__out" id="termOut" role="log" aria-live="polite" tabindex="0"></div>
+      <form class="term__form" id="termForm" autocomplete="off">
+        <label for="termIn" class="term__prompt">$</label>
+        <input id="termIn" class="term__input" type="text" spellcheck="false" aria-label="Digite um comando: help, sobre, skills, projetos, contato ou melody">
+      </form>
+    </div>
+  </section>
+
+  <section class="section reveal" id="jornada" aria-labelledby="jorT">
+    <h2 class="section__title" id="jorT"><span class="bow" aria-hidden="true"></span>Jornada</h2>
+    <ol class="timeline">
+      <li class="timeline__item"><span class="timeline__when">Previsão: 2027</span><h3>Tecnologia em Análise e Desenvolvimento de Sistemas</h3><p>Centro Universitário do Distrito Federal (UDF), 2º semestre.</p></li>
+      <li class="timeline__item timeline__item--live"><span class="timeline__when">Em andamento · até 01/12/2026</span><h3>Programa Hackers do Bem</h3><p>Segurança da Informação e Cybersecurity.</p></li>
+      <li class="timeline__item"><span class="timeline__when">Formação de apoio</span><h3>Lógica de Programação e Algoritmos</h3><p>Python e JavaScript.</p></li>
+      <li class="timeline__item"><span class="timeline__when">Idiomas</span><h3>Inglês intermediário</h3><p>Leitura técnica e comunicação básica.</p></li>
+    </ol>
+  </section>
+
+  <section class="section reveal" id="projetos" aria-labelledby="proT">
+    <h2 class="section__title" id="proT"><span class="bow" aria-hidden="true"></span>Projetos em andamento</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filtrar projetos por área"></div>
+    <div class="grid" id="projects" aria-live="polite"></div>
+  </section>
+
+  <section class="section reveal" id="skills" aria-labelledby="skT">
+    <h2 class="section__title" id="skT"><span class="bow" aria-hidden="true"></span>Competências e ferramentas</h2>
+    <ul class="chips" id="skillList"></ul>
+  </section>
+
+  <section class="section reveal" id="contato" aria-labelledby="ctT">
+    <h2 class="section__title" id="ctT"><span class="bow" aria-hidden="true"></span>Contato</h2>
+    <div class="contact" id="contactList"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Maria Eduarda Dantas · Brasília, DF</p>
+  <button class="footer__melody" id="melodyBtn" type="button" aria-label="Easter egg: orelhinhas rosa">
+    <svg viewBox="0 0 40 30" width="28" height="22" aria-hidden="true"><path d="M12 14C6 4 8 0 11 0s6 6 5 14ZM28 14C34 4 32 0 29 0s-6 6-5 14Z" fill="#FF85B3"/><path d="M14 22Q20 18 26 22L26 28Q20 24 14 28Z" fill="#F4A7C0"/></svg>
+  </button>
+</footer>
+
+<dialog class="modal" id="modal" aria-labelledby="modalT">
+  <article class="modal__box">
+    <button class="modal__close" id="modalClose" type="button" aria-label="Fechar">×</button>
+    <p class="modal__meta" id="modalMeta"></p>
+    <h3 id="modalT"></h3>
+    <p id="modalDesc"></p>
+    <ul class="chips" id="modalTags"></ul>
+  </article>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
